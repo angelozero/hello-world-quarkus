@@ -189,5 +189,6 @@ public class CarEntity extends PanacheEntity {
 }
 ```
 
+- *[To execute the project follow the steps 1 and 3](https://quarkus.io/get-started/)*
 - *[Github: AngeloZero: hello-world-quarkus](https://github.com/angelozero/hello-world-quarkus)*
 - *[Youtube: Modern Java is pretty cool and you can't avoid it anymore... - By Awesome](https://www.youtube.com/watch?v=lvHR2Xc9LMU)*
